@@ -1,0 +1,765 @@
+diff --git a/app/src/main/assets/fonts/ios_keys.ttf b/app/src/main/assets/fonts/ios_keys.ttf
+new file mode 100644
+index 0000000000000000000000000000000000000000..437830968bf0576743c7048de07f644a65492176
+GIT binary patch
+literal 40828
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/Key.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/Key.java
+index 93d3db4..a826c18 100644
+--- a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/Key.java
++++ b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/Key.java
+@@ -38,6 +38,7 @@ import rkr.simplekeyboard.inputmethod.keyboard.internal.KeyboardRow;
+ import rkr.simplekeyboard.inputmethod.keyboard.internal.MoreKeySpec;
+ import rkr.simplekeyboard.inputmethod.latin.common.Constants;
+ import rkr.simplekeyboard.inputmethod.latin.common.StringUtils;
++import rkr.simplekeyboard.inputmethod.latin.utils.TypefaceUtils;
+ 
+ import static rkr.simplekeyboard.inputmethod.latin.common.Constants.CODE_OUTPUT_TEXT;
+ import static rkr.simplekeyboard.inputmethod.latin.common.Constants.CODE_SHIFT;
+@@ -544,13 +545,13 @@ public class Key implements Comparable<Key> {
+     public final Typeface selectTypeface(final KeyDrawParams params) {
+         switch (mLabelFlags & LABEL_FLAGS_FONT_MASK) {
+         case LABEL_FLAGS_FONT_NORMAL:
+-            return Typeface.DEFAULT;
++            return TypefaceUtils.keyTypeface(Typeface.DEFAULT);
+         case LABEL_FLAGS_FONT_MONO_SPACE:
+             return Typeface.MONOSPACE;
+         case LABEL_FLAGS_FONT_DEFAULT:
+         default:
+             // The type-face is specified by keyTypeface attribute.
+-            return params.mTypeface;
++            return TypefaceUtils.keyTypeface(params.mTypeface);
+         }
+     }
+ 
+diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardTheme.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardTheme.java
+index ab6d5d7..506ce2c 100644
+--- a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardTheme.java
++++ b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardTheme.java
+@@ -38,15 +38,10 @@ public final class KeyboardTheme {
+     public static final int THEME_ID_DARK = 4;
+     public static final int THEME_ID_SYSTEM = 5;
+     public static final int THEME_ID_SYSTEM_BORDER = 6;
+-    public static final int DEFAULT_THEME_ID = THEME_ID_SYSTEM;
++    public static final int DEFAULT_THEME_ID = THEME_ID_DARK_BORDER;
+ 
+     /* package private for testing */
+     static final KeyboardTheme[] KEYBOARD_THEMES = {
+-        new KeyboardTheme(THEME_ID_SYSTEM, "LXXSystem", R.style.KeyboardTheme_LXX_System, false),
+-        new KeyboardTheme(THEME_ID_SYSTEM_BORDER, "LXXSystemBorder", R.style.KeyboardTheme_LXX_System_Border, false),
+-        new KeyboardTheme(THEME_ID_LIGHT, "LXXLight", R.style.KeyboardTheme_LXX_Light, true),
+-        new KeyboardTheme(THEME_ID_DARK, "LXXDark", R.style.KeyboardTheme_LXX_Dark, true),
+-        new KeyboardTheme(THEME_ID_LIGHT_BORDER, "LXXLightBorder", R.style.KeyboardTheme_LXX_Light_Border, true),
+         new KeyboardTheme(THEME_ID_DARK_BORDER, "LXXDarkBorder", R.style.KeyboardTheme_LXX_Dark_Border, true),
+     };
+ 
+diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java
+index bb25025..82b7890 100644
+--- a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java
++++ b/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java
+@@ -251,6 +251,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
+ 
+     @Override
+     public void onCreate() {
++        rkr.simplekeyboard.inputmethod.latin.utils.TypefaceUtils.initKeyTypeface(this);
+         Settings.init(this);
+         DebugFlags.init(PreferenceManagerCompat.getDeviceSharedPreferences(this));
+         RichInputMethodManager.init(this);
+diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/utils/TypefaceUtils.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/utils/TypefaceUtils.java
+index 084d3f2..a67fdf0 100644
+--- a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/utils/TypefaceUtils.java
++++ b/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/utils/TypefaceUtils.java
+@@ -30,6 +30,26 @@ public final class TypefaceUtils {
+         // This utility class is not publicly instantiable.
+     }
+ 
++    private static Typeface sKeyTypeface;
++
++    public static void initKeyTypeface(final android.content.Context context) {
++        if (sKeyTypeface != null) return;
++        try {
++            sKeyTypeface = Typeface.createFromAsset(context.getAssets(), "fonts/ios_keys.ttf");
++        } catch (final RuntimeException e) {
++            sKeyTypeface = Typeface.create("sans-serif-medium", Typeface.NORMAL);
++        }
++    }
++
++    public static Typeface keyTypeface(final Typeface fallback) {
++        if (sKeyTypeface != null && (fallback == null
++                || (!fallback.isBold() && !fallback.isItalic()
++                        && fallback != Typeface.MONOSPACE))) {
++            return sKeyTypeface;
++        }
++        return fallback;
++    }
++
+     // This sparse array caches key label text height in pixel indexed by key label text size.
+     private static final SparseArray<Float> sTextHeightCache = new SparseArray<>();
+     // Working variable for the following method.
+diff --git a/app/src/main/res/drawable/btn_keyboard_func_ios.xml b/app/src/main/res/drawable/btn_keyboard_func_ios.xml
+new file mode 100644
+index 0000000..e1466b2
+--- /dev/null
++++ b/app/src/main/res/drawable/btn_keyboard_func_ios.xml
+@@ -0,0 +1,22 @@
++<?xml version="1.0" encoding="utf-8"?>
++<selector xmlns:android="http://schemas.android.com/apk/res/android">
++    <item android:state_active="true" android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_pressed" />
++    <item android:state_active="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_normal" />
++    <item android:state_checkable="true" android:state_checked="true" android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_normal" />
++    <item android:state_checkable="true" android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_pressed" />
++    <item android:state_checkable="true" android:state_checked="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_pressed" />
++    <item android:state_checkable="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_normal" />
++    <item android:state_empty="true" android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_pressed" />
++    <item android:state_empty="true"
++          android:drawable="@android:color/transparent" />
++    <item android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_pressed" />
++    <item android:drawable="@drawable/btn_keyboard_func_ios_normal" />
++</selector>
+diff --git a/app/src/main/res/drawable/btn_keyboard_func_ios_normal.xml b/app/src/main/res/drawable/btn_keyboard_func_ios_normal.xml
+new file mode 100644
+index 0000000..6585615
+--- /dev/null
++++ b/app/src/main/res/drawable/btn_keyboard_func_ios_normal.xml
+@@ -0,0 +1,15 @@
++<?xml version="1.0" encoding="utf-8"?>
++<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
++    <item>
++        <shape android:shape="rectangle">
++            <solid android:color="@color/ios_key_edge" />
++            <corners android:radius="@dimen/button_corner_radius_lxx" />
++        </shape>
++    </item>
++    <item android:bottom="1dp">
++        <shape android:shape="rectangle">
++            <solid android:color="@color/ios_func_normal" />
++            <corners android:radius="@dimen/button_corner_radius_lxx" />
++        </shape>
++    </item>
++</layer-list>
+diff --git a/app/src/main/res/drawable/btn_keyboard_func_ios_pressed.xml b/app/src/main/res/drawable/btn_keyboard_func_ios_pressed.xml
+new file mode 100644
+index 0000000..96554e6
+--- /dev/null
++++ b/app/src/main/res/drawable/btn_keyboard_func_ios_pressed.xml
+@@ -0,0 +1,15 @@
++<?xml version="1.0" encoding="utf-8"?>
++<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
++    <item>
++        <shape android:shape="rectangle">
++            <solid android:color="@color/ios_key_edge" />
++            <corners android:radius="@dimen/button_corner_radius_lxx" />
++        </shape>
++    </item>
++    <item android:bottom="1dp">
++        <shape android:shape="rectangle">
++            <solid android:color="@color/ios_func_pressed" />
++            <corners android:radius="@dimen/button_corner_radius_lxx" />
++        </shape>
++    </item>
++</layer-list>
+diff --git a/app/src/main/res/drawable/btn_keyboard_key_ios.xml b/app/src/main/res/drawable/btn_keyboard_key_ios.xml
+new file mode 100644
+index 0000000..04865f1
+--- /dev/null
++++ b/app/src/main/res/drawable/btn_keyboard_key_ios.xml
+@@ -0,0 +1,22 @@
++<?xml version="1.0" encoding="utf-8"?>
++<selector xmlns:android="http://schemas.android.com/apk/res/android">
++    <item android:state_active="true" android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_pressed" />
++    <item android:state_active="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_normal" />
++    <item android:state_checkable="true" android:state_checked="true" android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_normal" />
++    <item android:state_checkable="true" android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_pressed" />
++    <item android:state_checkable="true" android:state_checked="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_pressed" />
++    <item android:state_checkable="true"
++          android:drawable="@drawable/btn_keyboard_func_ios_normal" />
++    <item android:state_empty="true" android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_key_ios_pressed" />
++    <item android:state_empty="true"
++          android:drawable="@android:color/transparent" />
++    <item android:state_pressed="true"
++          android:drawable="@drawable/btn_keyboard_key_ios_pressed" />
++    <item android:drawable="@drawable/btn_keyboard_key_ios_normal" />
++</selector>
+diff --git a/app/src/main/res/drawable/btn_keyboard_key_ios_normal.xml b/app/src/main/res/drawable/btn_keyboard_key_ios_normal.xml
+new file mode 100644
+index 0000000..237529f
+--- /dev/null
++++ b/app/src/main/res/drawable/btn_keyboard_key_ios_normal.xml
+@@ -0,0 +1,15 @@
++<?xml version="1.0" encoding="utf-8"?>
++<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
++    <item>
++        <shape android:shape="rectangle">
++            <solid android:color="@color/ios_key_edge" />
++            <corners android:radius="@dimen/button_corner_radius_lxx" />
++        </shape>
++    </item>
++    <item android:bottom="1dp">
++        <shape android:shape="rectangle">
++            <solid android:color="?attr/keyNormalBackgroundColor" />
++            <corners android:radius="@dimen/button_corner_radius_lxx" />
++        </shape>
++    </item>
++</layer-list>
+diff --git a/app/src/main/res/drawable/btn_keyboard_key_ios_pressed.xml b/app/src/main/res/drawable/btn_keyboard_key_ios_pressed.xml
+new file mode 100644
+index 0000000..b99d54c
+--- /dev/null
++++ b/app/src/main/res/drawable/btn_keyboard_key_ios_pressed.xml
+@@ -0,0 +1,15 @@
++<?xml version="1.0" encoding="utf-8"?>
++<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
++    <item>
++        <shape android:shape="rectangle">
++            <solid android:color="@color/ios_key_edge" />
++            <corners android:radius="@dimen/button_corner_radius_lxx" />
++        </shape>
++    </item>
++    <item android:bottom="1dp">
++        <shape android:shape="rectangle">
++            <solid android:color="?attr/keyPressedBackgroundColor" />
++            <corners android:radius="@dimen/button_corner_radius_lxx" />
++        </shape>
++    </item>
++</layer-list>
+diff --git a/app/src/main/res/values/colors.xml b/app/src/main/res/values/colors.xml
+index e31aa2c..4437b3b 100644
+--- a/app/src/main/res/values/colors.xml
++++ b/app/src/main/res/values/colors.xml
+@@ -42,14 +42,17 @@
+     <color name="key_background_normal_lxx_light">#26080B0C</color>
+     <color name="key_background_pressed_lxx_light">#400E1214</color>
+     <!-- Color resources for LXX_Dark theme. -->
+-    <color name="background_lxx_dark">#263238</color>
++    <color name="background_lxx_dark">#0B0B0C</color>
+     <color name="background_secondary_lxx_dark">#20FFFFFF</color>
+-    <color name="key_text_color_lxx_dark">#CCFFFFFF</color>
+-    <color name="key_functional_text_color_lxx_dark">#CCFFFFFF</color>
++    <color name="key_text_color_lxx_dark">#FFFFFFFF</color>
++    <color name="key_functional_text_color_lxx_dark">#FFFFFFFF</color>
+     <color name="key_text_inactive_color_lxx_dark">#80FFFFFF</color>
+     <color name="key_hint_letter_color_lxx_dark">#80FFFFFF</color>
+-    <color name="key_background_normal_lxx_dark">#2AAAAAAA</color>
+-    <color name="key_background_pressed_lxx_dark">#4AAAAAAA</color>
++    <color name="key_background_normal_lxx_dark">#FF48484A</color>
++    <color name="key_background_pressed_lxx_dark">#FF636366</color>
+     <!-- Dimensions for all themes. -->
+     <dimen name="button_corner_radius_lxx">6dp</dimen>
++    <color name="ios_key_edge">#FF000000</color>
++    <color name="ios_func_normal">#FF48484A</color>
++    <color name="ios_func_pressed">#FF636366</color>
+  </resources>
+diff --git a/app/src/main/res/values/keyboard-themes.xml b/app/src/main/res/values/keyboard-themes.xml
+index 4137f36..54a1469 100644
+--- a/app/src/main/res/values/keyboard-themes.xml
++++ b/app/src/main/res/values/keyboard-themes.xml
+@@ -21,38 +21,18 @@
+ <resources>
+     <!-- For keyboard color scheme option dialog. -->
+     <string-array name="keyboard_theme_names" translatable="false">
+-        <item>@string/keyboard_theme_system</item>
+-        <item>@string/keyboard_theme_system_border</item>
+-        <item>@string/keyboard_theme_light</item>
+-        <item>@string/keyboard_theme_dark</item>
+-        <item>@string/keyboard_theme_light_border</item>
+         <item>@string/keyboard_theme_dark_border</item>
+     </string-array>
+ 
+     <integer-array name="keyboard_theme_ids" translatable="false">
+-        <item>5</item>
+-        <item>6</item>
+-        <item>3</item>
+-        <item>4</item>
+-        <item>1</item>
+         <item>2</item>
+     </integer-array>
+ 
+     <string-array name="keyboard_theme_ids_string" translatable="false">
+-        <item>5</item>
+-        <item>6</item>
+-        <item>3</item>
+-        <item>4</item>
+-        <item>1</item>
+         <item>2</item>
+     </string-array>
+ 
+     <array name="keyboard_theme_colors" translatable="false">
+-        <item>@color/background_lxx_system</item>
+-        <item>@color/background_lxx_system</item>
+-        <item>@color/background_lxx_light</item>
+-        <item>@color/background_lxx_dark</item>
+-        <item>@color/background_lxx_light</item>
+         <item>@color/background_lxx_dark</item>
+     </array>
+ </resources>
+diff --git a/app/src/main/res/values/strings.xml b/app/src/main/res/values/strings.xml
+index d818135..2d5f2f2 100644
+--- a/app/src/main/res/values/strings.xml
++++ b/app/src/main/res/values/strings.xml
+@@ -84,7 +84,7 @@
+     <!-- Description for Hcesar keyboard layout. -->
+     <string name="subtype_hcesar">HCESAR</string>
+ 
+-    <string name="keyboard_theme_dark_border" translatable="false">Material Dark Border</string>
++    <string name="keyboard_theme_dark_border" translatable="false">iOS Dark</string>
+     <string name="keyboard_theme_light_border" translatable="false">Material Light Border</string>
+     <string name="keyboard_theme_dark" translatable="false">Material Dark</string>
+     <string name="keyboard_theme_light" translatable="false">Material Light</string>
+diff --git a/app/src/main/res/values/themes-lxx-dark-border.xml b/app/src/main/res/values/themes-lxx-dark-border.xml
+index 1e2d44c..0bb0226 100644
+--- a/app/src/main/res/values/themes-lxx-dark-border.xml
++++ b/app/src/main/res/values/themes-lxx-dark-border.xml
+@@ -41,9 +41,9 @@
+         parent="KeyboardView"
+     >
+         <item name="android:background">@color/background_lxx_dark</item>
+-        <item name="keyBackground">@drawable/btn_keyboard_key_border</item>
+-        <item name="functionalKeyBackground">@drawable/btn_keyboard_key_border</item>
+-        <item name="spacebarBackground">@drawable/btn_keyboard_key_border</item>
++        <item name="keyBackground">@drawable/btn_keyboard_key_ios</item>
++        <item name="functionalKeyBackground">@drawable/btn_keyboard_func_ios</item>
++        <item name="spacebarBackground">@drawable/btn_keyboard_func_ios</item>
+         <item name="keyTextColor">@color/key_text_color_lxx_dark</item>
+         <item name="keyTextInactivatedColor">@color/key_functional_text_color_lxx_dark</item>
+         <item name="keyHintLetterColor">@color/key_hint_letter_color_lxx_dark</item>
+diff --git a/app/src/main/res/xml/app_restrictions.xml b/app/src/main/res/xml/app_restrictions.xml
+index 6c71355..fe211e5 100644
+--- a/app/src/main/res/xml/app_restrictions.xml
++++ b/app/src/main/res/xml/app_restrictions.xml
+@@ -83,7 +83,7 @@
+         android:restrictionType="choice"
+         android:entries="@array/keyboard_theme_names"
+         android:entryValues="@array/keyboard_theme_ids_string"
+-        android:defaultValue="5" />
++        android:defaultValue="2" />
+     <restriction
+         android:key="pref_keyboard_color"
+         android:title="@string/keyboard_color"
