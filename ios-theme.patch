@@ -419,7 +419,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/Key.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/Key.java
-index 93d3db4..a826c18 100644
+index 93d3db4..43d7d21 100644
 --- a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/Key.java
 +++ b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/Key.java
 @@ -38,6 +38,7 @@ import rkr.simplekeyboard.inputmethod.keyboard.internal.KeyboardRow;
@@ -446,6 +446,15 @@ index 93d3db4..a826c18 100644
          }
      }
  
+@@ -617,7 +618,7 @@ public class Key implements Comparable<Key> {
+         if (previewHasLetterSize()) {
+             return selectTypeface(params);
+         }
+-        return Typeface.DEFAULT_BOLD;
++        return TypefaceUtils.keyTypeface(Typeface.DEFAULT_BOLD);
+     }
+ 
+     public final boolean isAlignHintLabelToBottom(final int defaultFlags) {
 diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardTheme.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardTheme.java
 index ab6d5d7..506ce2c 100644
 --- a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardTheme.java
@@ -467,6 +476,27 @@ index ab6d5d7..506ce2c 100644
          new KeyboardTheme(THEME_ID_DARK_BORDER, "LXXDarkBorder", R.style.KeyboardTheme_LXX_Dark_Border, true),
      };
  
+diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardView.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardView.java
+index 7b04301..da732e2 100644
+--- a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardView.java
++++ b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/KeyboardView.java
+@@ -121,6 +121,7 @@ public class KeyboardView extends View {
+ 
+     public KeyboardView(final Context context, final AttributeSet attrs, final int defStyle) {
+         super(context, attrs, defStyle);
++        TypefaceUtils.initKeyTypeface(context);
+ 
+         final TypedArray keyboardViewAttr = context.obtainStyledAttributes(attrs,
+                 R.styleable.KeyboardView, defStyle, R.style.KeyboardView);
+@@ -410,7 +411,7 @@ public class KeyboardView extends View {
+             paint.setTextSize(key.selectHintTextSize(params));
+             paint.setColor(key.selectHintTextColor(params));
+             // TODO: Should add a way to specify type face for hint letters
+-            paint.setTypeface(Typeface.DEFAULT_BOLD);
++            paint.setTypeface(TypefaceUtils.keyTypeface(Typeface.DEFAULT_BOLD));
+             blendAlpha(paint, params.mAnimAlpha);
+             final float labelCharHeight = TypefaceUtils.getReferenceCharHeight(paint);
+             final float labelCharWidth = TypefaceUtils.getReferenceCharWidth(paint);
 diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java
 index bb25025..82b7890 100644
 --- a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java
@@ -480,10 +510,10 @@ index bb25025..82b7890 100644
          DebugFlags.init(PreferenceManagerCompat.getDeviceSharedPreferences(this));
          RichInputMethodManager.init(this);
 diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/utils/TypefaceUtils.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/utils/TypefaceUtils.java
-index 084d3f2..a67fdf0 100644
+index 084d3f2..10e3f83 100644
 --- a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/utils/TypefaceUtils.java
 +++ b/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/utils/TypefaceUtils.java
-@@ -30,6 +30,26 @@ public final class TypefaceUtils {
+@@ -30,6 +30,21 @@ public final class TypefaceUtils {
          // This utility class is not publicly instantiable.
      }
  
@@ -499,12 +529,7 @@ index 084d3f2..a67fdf0 100644
 +    }
 +
 +    public static Typeface keyTypeface(final Typeface fallback) {
-+        if (sKeyTypeface != null && (fallback == null
-+                || (!fallback.isBold() && !fallback.isItalic()
-+                        && fallback != Typeface.MONOSPACE))) {
-+            return sKeyTypeface;
-+        }
-+        return fallback;
++        return sKeyTypeface != null ? sKeyTypeface : fallback;
 +    }
 +
      // This sparse array caches key label text height in pixel indexed by key label text size.
@@ -763,3 +788,39 @@ index 6c71355..fe211e5 100644
      <restriction
          android:key="pref_keyboard_color"
          android:title="@string/keyboard_color"
+diff --git a/app/src/main/res/xml/key_styles_common.xml b/app/src/main/res/xml/key_styles_common.xml
+index ec40bea..4ceb458 100644
+--- a/app/src/main/res/xml/key_styles_common.xml
++++ b/app/src/main/res/xml/key_styles_common.xml
+@@ -81,7 +81,8 @@
+     <!-- TODO: Currently there is no way to specify icon alignment per theme. -->
+     <key-style
+         latin:styleName="spaceKeyStyle"
+-        latin:keySpec="!icon/space_key|!code/key_space"
++        latin:keySpec="space|!code/key_space"
++        latin:keyLabelFlags="preserveCase|followKeyLabelRatio|followFunctionalTextColor"
+         latin:backgroundType="spacebar"
+         latin:keyActionFlags="noKeyPreview|enableLongPress" />
+     <!-- U+200C: ZERO WIDTH NON-JOINER
+diff --git a/app/src/main/res/xml/key_styles_enter.xml b/app/src/main/res/xml/key_styles_enter.xml
+index 1a6b545..ebc50e7 100644
+--- a/app/src/main/res/xml/key_styles_enter.xml
++++ b/app/src/main/res/xml/key_styles_enter.xml
+@@ -26,7 +26,7 @@
+     <!-- Enter key style -->
+     <key-style
+         latin:styleName="defaultEnterKeyStyle"
+-        latin:keySpec="!icon/enter_key|!code/key_enter"
++        latin:keySpec="return|!code/key_enter"
+         latin:keyLabelFlags="preserveCase|autoXScale|followKeyLabelRatio|followFunctionalTextColor"
+         latin:keyActionFlags="noKeyPreview"
+         latin:backgroundType="action"
+@@ -40,7 +40,7 @@
+         >
+             <key-style
+                 latin:styleName="enterKeyStyle"
+-                latin:keySpec="!icon/enter_key|!code/key_shift_enter"
++                latin:keySpec="return|!code/key_shift_enter"
+                 latin:parentStyle="defaultEnterKeyStyle" />
+         </case>
+         <case
