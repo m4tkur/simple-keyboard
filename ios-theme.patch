@@ -816,7 +816,7 @@ index 6c71355..fe211e5 100644
          android:title="@string/keyboard_color"
 diff --git a/app/src/main/res/xml/key_space_ios.xml b/app/src/main/res/xml/key_space_ios.xml
 new file mode 100644
-index 0000000..ac72a73
+index 0000000..6ef7fad
 --- /dev/null
 +++ b/app/src/main/res/xml/key_space_ios.xml
 @@ -0,0 +1,40 @@
@@ -851,12 +851,12 @@ index 0000000..ac72a73
 +                latin:keyStyle="languageSwitchKeyStyle" />
 +            <Key
 +                latin:keyStyle="spaceKeyStyle"
-+                latin:keyWidth="60%p" />
++                latin:keyWidth="35%p" />
 +        </case>
 +        <default>
 +            <Key
 +                latin:keyStyle="spaceKeyStyle"
-+                latin:keyWidth="70%p" />
++                latin:keyWidth="45%p" />
 +        </default>
 +    </switch>
 +</merge>
@@ -897,19 +897,15 @@ index 1a6b545..ebc50e7 100644
          </case>
          <case
 diff --git a/app/src/main/res/xml/row_qwerty4.xml b/app/src/main/res/xml/row_qwerty4.xml
-index 68b7ce4..056f0ee 100644
+index 68b7ce4..44c7436 100644
 --- a/app/src/main/res/xml/row_qwerty4.xml
 +++ b/app/src/main/res/xml/row_qwerty4.xml
-@@ -28,11 +28,7 @@
-             latin:keyStyle="toSymbolKeyStyle"
-             latin:keyWidth="15%p" />
+@@ -30,7 +30,7 @@
          <include
--            latin:keyboardLayout="@xml/key_comma" />
--        <include
+             latin:keyboardLayout="@xml/key_comma" />
+         <include
 -            latin:keyboardLayout="@xml/key_space_5kw" />
--        <include
--            latin:keyboardLayout="@xml/key_period" />
 +            latin:keyboardLayout="@xml/key_space_ios" />
+         <include
+             latin:keyboardLayout="@xml/key_period" />
          <Key
-             latin:keyStyle="enterKeyStyle"
-             latin:keyWidth="fillRight" />
