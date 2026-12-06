@@ -497,6 +497,19 @@ index 7b04301..da732e2 100644
              blendAlpha(paint, params.mAnimAlpha);
              final float labelCharHeight = TypefaceUtils.getReferenceCharHeight(paint);
              final float labelCharWidth = TypefaceUtils.getReferenceCharWidth(paint);
+diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/internal/KeyboardTextsTable.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/internal/KeyboardTextsTable.java
+index 93b1b5a..1bc2eb2 100644
+--- a/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/internal/KeyboardTextsTable.java
++++ b/app/src/main/java/rkr/simplekeyboard/inputmethod/keyboard/internal/KeyboardTextsTable.java
+@@ -269,7 +269,7 @@ public final class KeyboardTextsTable {
+         /* keyspec_symbols_9 */ "9",
+         /* keyspec_symbols_0 */ "0",
+         // Label for "switch to symbols" key.
+-        /* keylabel_to_symbol */ "?123",
++        /* keylabel_to_symbol */ "123",
+         /* additional_morekeys_symbols_1 ~ */
+         EMPTY, EMPTY, EMPTY, EMPTY, EMPTY, EMPTY, EMPTY, EMPTY, EMPTY, EMPTY,
+         /* ~ additional_morekeys_symbols_0 */
 diff --git a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java b/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java
 index bb25025..82b7890 100644
 --- a/app/src/main/java/rkr/simplekeyboard/inputmethod/latin/LatinIME.java
@@ -702,6 +715,19 @@ index e31aa2c..4437b3b 100644
 +    <color name="ios_func_normal">#FF48484A</color>
 +    <color name="ios_func_pressed">#FF636366</color>
   </resources>
+diff --git a/app/src/main/res/values/config.xml b/app/src/main/res/values/config.xml
+index 5d6b82c..c815bf7 100644
+--- a/app/src/main/res/values/config.xml
++++ b/app/src/main/res/values/config.xml
+@@ -50,7 +50,7 @@
+     <fraction name="config_key_preview_text_ratio">82%</fraction>
+     <fraction name="config_key_letter_ratio_lxx">55%</fraction>
+     <fraction name="config_key_large_letter_ratio_lxx">90%</fraction>
+-    <fraction name="config_key_label_ratio_lxx">34%</fraction>
++    <fraction name="config_key_label_ratio_lxx">30%</fraction>
+     <fraction name="config_key_hint_letter_ratio_lxx">25%</fraction>
+     <fraction name="config_key_hint_label_ratio_lxx">30%</fraction>
+     <fraction name="config_key_shifted_letter_hint_ratio_lxx">35%</fraction>
 diff --git a/app/src/main/res/values/keyboard-themes.xml b/app/src/main/res/values/keyboard-themes.xml
 index 4137f36..54a1469 100644
 --- a/app/src/main/res/values/keyboard-themes.xml
@@ -788,6 +814,52 @@ index 6c71355..fe211e5 100644
      <restriction
          android:key="pref_keyboard_color"
          android:title="@string/keyboard_color"
+diff --git a/app/src/main/res/xml/key_space_ios.xml b/app/src/main/res/xml/key_space_ios.xml
+new file mode 100644
+index 0000000..ac72a73
+--- /dev/null
++++ b/app/src/main/res/xml/key_space_ios.xml
+@@ -0,0 +1,40 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++/*
++**
++** Copyright 2012, The Android Open Source Project
++**
++** Licensed under the Apache License, Version 2.0 (the "License");
++** you may not use this file except in compliance with the License.
++** You may obtain a copy of the License at
++**
++**     http://www.apache.org/licenses/LICENSE-2.0
++**
++** Unless required by applicable law or agreed to in writing, software
++** distributed under the License is distributed on an "AS IS" BASIS,
++** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++** See the License for the specific language governing permissions and
++** limitations under the License.
++*/
++-->
++
++<merge
++    xmlns:latin="http://schemas.android.com/apk/res-auto"
++    >
++    <switch>
++        <case
++            latin:languageSwitchKeyEnabled="true"
++            >
++            <Key
++                latin:keyStyle="languageSwitchKeyStyle" />
++            <Key
++                latin:keyStyle="spaceKeyStyle"
++                latin:keyWidth="60%p" />
++        </case>
++        <default>
++            <Key
++                latin:keyStyle="spaceKeyStyle"
++                latin:keyWidth="70%p" />
++        </default>
++    </switch>
++</merge>
 diff --git a/app/src/main/res/xml/key_styles_common.xml b/app/src/main/res/xml/key_styles_common.xml
 index ec40bea..4ceb458 100644
 --- a/app/src/main/res/xml/key_styles_common.xml
@@ -824,3 +896,20 @@ index 1a6b545..ebc50e7 100644
                  latin:parentStyle="defaultEnterKeyStyle" />
          </case>
          <case
+diff --git a/app/src/main/res/xml/row_qwerty4.xml b/app/src/main/res/xml/row_qwerty4.xml
+index 68b7ce4..056f0ee 100644
+--- a/app/src/main/res/xml/row_qwerty4.xml
++++ b/app/src/main/res/xml/row_qwerty4.xml
+@@ -28,11 +28,7 @@
+             latin:keyStyle="toSymbolKeyStyle"
+             latin:keyWidth="15%p" />
+         <include
+-            latin:keyboardLayout="@xml/key_comma" />
+-        <include
+-            latin:keyboardLayout="@xml/key_space_5kw" />
+-        <include
+-            latin:keyboardLayout="@xml/key_period" />
++            latin:keyboardLayout="@xml/key_space_ios" />
+         <Key
+             latin:keyStyle="enterKeyStyle"
+             latin:keyWidth="fillRight" />
